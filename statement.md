@@ -28,9 +28,9 @@ IT students or researchers needing a lightweight tool to analyze dummy server da
 
 **Automated Log Ingestion:** Reads and parses server log files line by line for performance and reduced memory usage.
 
-**Threat Detection:**logic to flag specific attack types, including SQL injection (SQLi), XSS, and brute force anomalies.
+**Threat Detection:** logic to flag specific attack types, including SQL injection (SQLi), XSS, and brute force anomalies.
 
 **Fault Tolerant Error Handling:** Safely catches skips and logs the corrupted or malformed text lines without stopping the main app.
 
-**Automated Reporting:**a structured CSV alert file summarizing the identified threats is generated.
+**Automated Reporting:** a structured CSV alert file summarizing the identified threats is generated.
 

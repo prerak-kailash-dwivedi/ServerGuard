@@ -70,4 +70,4 @@ Other small things: only the path is checked (not user agent or POST data), and 
 
 Issues and PRs are fine if you want to add signatures or fix something.
 
-Made by [@prerak-dwivedi](https://github.com/prerak-dwivedi)
+Made by [@prerak kailash dwivedi](https://github.com/prerak-kailash-dwivedi)

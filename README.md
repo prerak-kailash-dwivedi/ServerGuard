@@ -15,7 +15,7 @@ If a line is broken and can't be parsed it doesn't crash, the line just gets sav
 No libraries needed, just python (I used 3.14, anything 3.10+ should be fine).
 
 ```
-git clone https://github.com/prerak-dwivedi/ServerGuard.git
+git clone https://github.com/prerak-kailash-dwivedi/ServerGuard.git
 cd ServerGuard
 python main.py
 ```
